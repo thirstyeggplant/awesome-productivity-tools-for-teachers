@@ -62,6 +62,7 @@ Many are free for teachers and charge schools for the extras. Check your school'
 ## Talking to families
 
 - [Remind](https://www.remind.com) - Messages to pupils and parents without sharing phone numbers.
+- [Liite](https://liite.co/education) - A class page or small website built from blocks, with forms, event RSVPs and QR codes for families; free plan, and 60% off yearly paid plans for teachers who verify with a school email.
 
 ## Making materials
 
