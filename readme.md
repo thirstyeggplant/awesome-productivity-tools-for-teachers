@@ -54,6 +54,7 @@ Many are free for teachers and charge schools for the extras. Check your school'
 - [CommonLit](https://www.commonlit.org) - A free library of texts with questions, by level.
 - [ReadWorks](https://www.readworks.org) - Free passages and question sets.
 - [Newsela](https://newsela.com) - News articles rewritten at several reading levels.
+- [Library of Alexandria](https://libraryofalexandria.com/pages/teacher-packs) - 200,000+ classic books to read and listen to, in 25 languages, with a free preview of every book and a free trial; free teacher packs for classroom reading.
 
 ## Grading
 
