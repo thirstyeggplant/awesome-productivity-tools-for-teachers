@@ -62,6 +62,7 @@ Many are free for teachers and charge schools for the extras. Check your school'
 ## Talking to families
 
 - [Remind](https://www.remind.com) - Messages to pupils and parents without sharing phone numbers.
+- [wa2agent](https://wa2agent.link/guides/whatsapp-deadlines-to-google-calendar) - Hosted, read-only WhatsApp MCP server that lets Instinct or Muse spot school date changes in the parent chats you choose.
 
 ## Making materials
 
