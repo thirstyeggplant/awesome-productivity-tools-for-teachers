@@ -54,6 +54,7 @@ Many are free for teachers and charge schools for the extras. Check your school'
 - [CommonLit](https://www.commonlit.org) - A free library of texts with questions, by level.
 - [ReadWorks](https://www.readworks.org) - Free passages and question sets.
 - [Newsela](https://newsela.com) - News articles rewritten at several reading levels.
+- [JLPT Read](https://jlptread.com/jlpt-reading) - Japanese short stories at JLPT N5 to N1 with audio, toggleable furigana, and printable kanji worksheets (free with optional paid subscription).
 
 ## Grading
 
