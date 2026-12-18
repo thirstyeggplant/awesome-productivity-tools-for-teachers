@@ -54,6 +54,7 @@ Many are free for teachers and charge schools for the extras. Check your school'
 - [CommonLit](https://www.commonlit.org) - A free library of texts with questions, by level.
 - [ReadWorks](https://www.readworks.org) - Free passages and question sets.
 - [Newsela](https://newsela.com) - News articles rewritten at several reading levels.
+- [HSK Read](https://hskread.com/articles) - Short Chinese (Mandarin) texts written for each HSK level, with optional pinyin and comprehension questions; free to read, with an optional paid plan.
 
 ## Grading
 
