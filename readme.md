@@ -34,6 +34,7 @@ Many are free for teachers and charge schools for the extras. Check your school'
 - [PBS LearningMedia](https://www.pbslearningmedia.org) - Free videos and lesson plans by subject and age.
 - [Common Sense Education](https://www.commonsense.org/education) - Reviews of educational technology and a digital citizenship curriculum.
 - [Teachers Pay Teachers](https://www.teacherspayteachers.com) - Materials made and sold by teachers, many free.
+- [Japan Tea Production Chart Widget](https://www.prefecturestea.com/embed/tea-production-chart) - Free, zero-tracking embeddable chart of 100 years of official Japanese agricultural tea production and export data for economics and geography lessons (published by a Japanese tea shop; the chart widget and open dataset are free with no login).
 
 ## Quizzes and checking understanding
 
