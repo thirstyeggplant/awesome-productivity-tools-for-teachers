@@ -64,6 +64,7 @@ Many are free for teachers and charge schools for the extras. Check your school'
 - [Remind](https://www.remind.com) - Messages to pupils and parents without sharing phone numbers.
 
 ## Making materials
+- [TeachAI Toolkit](https://www.teachaitoolkit.com/) - Guides comparing free and low-cost AI tools for K-12 teachers, with free-plan limits and privacy notes.
 
 - [Canva for Education](https://www.canva.com/education/) - Free for school teachers.
 - [Screencastify](https://www.screencastify.com) - Records the screen for a lesson.
