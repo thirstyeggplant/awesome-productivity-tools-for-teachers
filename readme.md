@@ -34,6 +34,7 @@ Many are free for teachers and charge schools for the extras. Check your school'
 - [PBS LearningMedia](https://www.pbslearningmedia.org) - Free videos and lesson plans by subject and age.
 - [Common Sense Education](https://www.commonsense.org/education) - Reviews of educational technology and a digital citizenship curriculum.
 - [Teachers Pay Teachers](https://www.teacherspayteachers.com) - Materials made and sold by teachers, many free.
+- [DrawMini Class Set](https://drawmini.com/class-set/) - Free drawing lessons for a class: pick up to 12 drawings, share one link and a QR poster, with printable worksheets and no student accounts.
 
 ## Quizzes and checking understanding
 
