@@ -70,6 +70,7 @@ Many are free for teachers and charge schools for the extras. Check your school'
 - [Diffit](https://web.diffit.me) - Rewrites any text for a chosen reading level.
 - [MagicSchool](https://www.magicschool.ai) - AI tools for lesson plans, rubrics and letters.
 - [Khanmigo for teachers](https://www.khanmigo.ai/teachers) - Khan Academy's AI assistant, free for teachers.
+- [SkillXM (LianXueBao)](https://skillxm.cn/) - Chinese primary-school teaching tools for making practice materials; freemium, in Chinese.
 
 ## Programming
 
