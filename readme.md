@@ -26,6 +26,7 @@ Many are free for teachers and charge schools for the extras. Check your school'
 
 - [Khan Academy](https://www.khanacademy.org) - Lessons and exercises to assign, with reports for the teacher.
 - [PhET](https://phet.colorado.edu) - Free interactive simulations for science and mathematics.
+- [Scivra](https://scivra.com) - 122 interactive 3D science labs (physics, chemistry, biology) for high-school students in the browser, 11 languages; 3 labs free without login, freemium ($7.99/mo).
 - [Desmos Classroom](https://teacher.desmos.com) - Free interactive mathematics lessons with a live view of every pupil's work.
 - [GeoGebra](https://www.geogebra.org) - Mathematics tools and a library of classroom activities.
 - [CK-12](https://www.ck12.org) - Free, adaptable textbooks and practice.
